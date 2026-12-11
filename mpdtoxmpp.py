@@ -1,4 +1,13 @@
 #!/usr/bin/env python3
+"""mpdtoxmpp: publish what MPD is playing as an XMPP User Tune (XEP-0118).
+
+While MPD is playing, the current track is published on the account's PEP
+node. When MPD is paused or stopped, MPD is unreachable, or the daemon exits,
+the tune is cleared.
+
+Requirements:  pip install slixmpp python-mpd2
+Usage:         mpdtoxmpp.py -c /path/to/config.ini [-v]
+"""
 
 import argparse
 import asyncio
