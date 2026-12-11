@@ -1,0 +1,8 @@
+[mpd]
+host = pi
+port = 6600
+password = pauljohn
+
+[xmpp]
+account = gnap@movim.eu
+password = gnapgnap
