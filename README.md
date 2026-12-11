@@ -21,6 +21,10 @@ Install the dependencies
 
 ```
 pip install slixmpp python-mpd2
+
+or
+
+apt install python3-slixmpp python3-mpd # On Debian or Ubuntu
 ```
 
 Launch the daemon
