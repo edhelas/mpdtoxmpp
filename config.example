@@ -1,7 +1,7 @@
 [mpd]
-host = pi
+host = mpd.host
 port = 6600
-password = pauljohn
+password = passw0rd
 
 [xmpp]
 account = gnap@movim.eu
